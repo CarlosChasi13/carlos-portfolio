@@ -16,13 +16,13 @@ const experiences = [
     company: "Prowess ec",
     period: "2023-2024",
     description:
-      "Pruebas, mantenimiento y desarrollo del sitio web del departamente de Mentorías en Prowess usando React, Javascript y CSsS",
+      "Pruebas, mantenimiento y desarrollo del sitio web del departamento de Mentorías en Prowess usando React, Javascript y CSS",
   },
   {
     title: "Asistente Técnico en Servicios Informáticos",
     company: "Redycom",
     period: "2022",
-    description: "Enrutamiento de cableado estructuraado, pruebsa funcionales  plicaciónes web y móviles. Mantenimiento de equipos y soprote técnico.",
+    description: "Enrutamiento de cableado estructurado, pruebas funcionales en aplicaciones web y móviles. Mantenimiento de equipos y soprote técnico.",
   },
 ]
 
@@ -57,7 +57,7 @@ export function Timeline() {
                 <div className="text-zinc-400 mb-4">
                   {experience.company} | {experience.period}
                 </div>
-                <p className="text-zinc-300">{experience.description}</p>
+                <p className="text-zinc-300 text-justify">{experience.description}</p>
               </div>
             </div>
           </motion.div>

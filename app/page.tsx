@@ -272,9 +272,9 @@ export default function Portfolio() {
             />
             <ProjectCard
               title="Prowess Mentorías"
-              description="Un sistema web para almacenar, recolectar datos, guardar información y generar recordatorios para emprendedores
+              description="Un sistema web para almacenar, recolectar datos, guardar información y generar recordatorios orientado a emprendedores
               y personas asociadas al proyecto “Asistencia Técnica para el fortalecimiento de
-Emprendimientos de personas refugiadas, solicitantes de asilo y personas de interés de ACNUR”,"
+              Emprendimientos de personas refugiadas, solicitantes de asilo y personas de interés de ACNUR”,"
               tags={["React", "MySql", "Tailwind CSS", "Javascript"]}
               image="/Prowess_ec.png?height=400&width=600"
               demoUrl="https://mentorias.prowessec.com/"

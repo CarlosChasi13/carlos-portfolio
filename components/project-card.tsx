@@ -47,7 +47,7 @@ export function ProjectCard({ title, description, tags, image, demoUrl, repoUrl 
 
           <div className="p-6 flex-grow">
             <h3 className="text-xl font-bold mb-2">{title}</h3>
-            <p className="text-zinc-400 mb-4">{description}</p>
+            <p className="text-zinc-400 mb-4 text-justify">{description}</p>
 
             <div className="flex flex-wrap gap-2 mb-6">
               {tags.map((tag, index) => (
