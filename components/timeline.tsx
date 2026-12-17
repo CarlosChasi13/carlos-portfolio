@@ -5,11 +5,11 @@ import { useMobile } from "@/hooks/use-mobile"
 
 const experiences = [
   {
-    title: "Desarrollador Full Stack",
+    title: "Desarrollador Full Stack - Junior",
     company: "Mivilsoft.",
-    period: "2024 - 2025",
+    period: "2024 - 2025 | 2026",
     description:
-      "Desarrollo de aplicaciones móviles con React Native, implementación de servicios backend con python. Creación de módulos personalizados sobre plataformas ERP, soporte técnico, pruebas funcionales y aseguramiento de la calidad en aplicaciones web y móviles. Obtención de datos de equipos especializados para registro y asaistencia.",
+      "Desarrollo de aplicaciones móviles con React Native, implementación de servicios backend con python. Creación de módulos personalizados sobre plataformas ERP, soporte técnico. Obtención de datos de equipos especializados para registro y asaistencia. Migración de aplicaciones a nuevsa versiones. Desarrollo de apps de pago. Software Testing y Test Planning en aplicaciones web y móviles. Desarrollo de Software POS. Integración de lectores NFC.",
   },
   {
     title: "Desarollador Web",

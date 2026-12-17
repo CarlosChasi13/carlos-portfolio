@@ -106,7 +106,7 @@ export default function Portfolio() {
         </div>
       </section>
 
-      {/*Acerc de */}
+      {/*Acerca de */}
       <section id="about" className="py-32 relative">
         <div className="absolute inset-0 z-0">
           <div className="absolute top-1/4 right-1/4 w-64 h-64 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10"></div>
@@ -121,7 +121,7 @@ export default function Portfolio() {
               <div className="absolute -inset-4 rounded-xl bg-gradient-to-r from-blue-500/20 to-cyan-500/20 blur-xl opacity-70"></div>
               <div className="relative aspect-square rounded-xl overflow-hidden border border-zinc-800">
                 <img
-                  src="/placeholder.svg?height=600&width=600"
+                  src="/Carlos.jpg?height=600&width=600"
                   alt="Carlos Chasi"
                   className="w-full h-full object-cover"
                 />
@@ -210,7 +210,9 @@ export default function Portfolio() {
             <SkillBadge name="PostgreSQL" level={65} />
             <SkillBadge name="SQL Server" level={75} />
             <SkillBadge name="Docker" level={60} />
+            <SkillBadge name="Odoo" level={65} />
             <SkillBadge name="Git" level={85} />
+            <SkillBadge name="XML" level={65} />
             <SkillBadge name="Api Rest" level={85} />
             <SkillBadge name="C#" level={60} />
             <SkillBadge name=".Net" level={45} />
