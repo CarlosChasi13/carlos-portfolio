@@ -129,7 +129,7 @@ export default function Portfolio() {
                 <div className="absolute bottom-0 left-0 w-full p-6">
                   <div className="flex items-center gap-2">
                     <div className="w-3 h-3 rounded-full bg-green-500 animate-pulse"></div>
-                    <span className="text-sm font-medium">Disponible para trabajo</span>
+                    <span className="text-sm font-medium">Disponible para trabajar</span>
                   </div>
                 </div>
               </div>
@@ -138,26 +138,15 @@ export default function Portfolio() {
             <div className="space-y-6">
               <GlassmorphicCard>
                 <p className="text-lg text-zinc-300">
-                  Ingeniero de Software graduado de la Universidad de las Fuerzas Ar
-                  madas ESPE. Profesional proactivo con experiencia en el desarrollo y
-                  mantenimiento de sistemas informáticos y soluciones digitales automa-
-                  tizadas.
+                  Ingeniero de Software graduado de la Universidad de las Fuerzas Armadas ESPE. Profesional proactivo con experiencia en el desarrollo y mantenimiento de sistemas informáticos y soluciones digitales automatizadas.
                 </p>
                 <p className="text-lg text-zinc-300 mt-4">
-                  Cuento con habilidades sólidas en gestión de bases de datos,
-                  desarrollo frontend y backend, análisis de requerimientos técnicos y op
-                  timización de procesos administrativos para mejorar la eficiencia orga
-                  nizacional. Poseo experiencia en proyectos de gestión empresarial y aca
-                  démica con soluciones web y aplicaciones móviles.
-                  He participado en proyectos de gestión empresarial y académica con soluciones web
-                  y aplicaciones móviles.
+                  Cuento con habilidades sólidas en gestión de bases de datos, desarrollo frontend y backend, análisis de requerimientos técnicos y optimización de procesos administrativos para mejorar la eficiencia organizacional. Poseo experiencia en proyectos de gestión empresarial y académica con soluciones web y aplicaciones móviles.
+                  He participado en proyectos de gestión empresarial y académica con soluciones web y aplicaciones móviles.
                 </p>
                 <p className="text-lg text-zinc-300 mt-4">
-                  Me destaco por mi
-                  capacidad de aprendizaje continuo, adaptabilidad a diferentes entornos
-                  tecnológicos, entrega de productos de alta calidad y facilidad para el tra
-                  bajo en equipo. Busco una oportunidad que me permita seguir creciendo
-                  profesionalmente y aportar valor mediante soluciones tecnológicas.
+                  Me destaco por mi capacidad de aprendizaje continuo, adaptabilidad a diferentes entornos tecnológicos, entrega de productos de alta calidad y facilidad para el tra
+                  bajo en equipo. Busco una oportunidad que me permita seguir creciendo profesionalmente y aportar valor mediante soluciones tecnológicas.
                 </p>
 
                 <div className="grid grid-cols-2 gap-4 mt-8">
@@ -176,8 +165,8 @@ export default function Portfolio() {
                     <div className="font-medium">Ambato</div>
                   </div>
                   <div className="space-y-1">
-                    <div className="text-sm text-zinc-500">Disponible</div>
-                    <div className="font-medium text-green-500">Listo para trabajar</div>
+                    <div className="text-sm text-zinc-500">Estatus</div>
+                    <div className="font-medium text-green-500">Listo para nuevos retos</div>
                   </div>
                 </div>
 
