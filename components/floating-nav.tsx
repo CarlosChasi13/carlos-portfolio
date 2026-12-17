@@ -55,7 +55,7 @@ export function FloatingNav() {
           {isMobile ? (
             <div className="relative flex items-center justify-between">
               <Link href="/" className="font-bold text-lg">
-                <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-cyan-500">CAA</span>
+                <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-cyan-500">CA</span>
                 <span className="text-white">Chasi</span>
               </Link>
               <Button

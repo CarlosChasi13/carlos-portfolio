@@ -129,7 +129,7 @@ export default function Portfolio() {
                 <div className="absolute bottom-0 left-0 w-full p-6">
                   <div className="flex items-center gap-2">
                     <div className="w-3 h-3 rounded-full bg-green-500 animate-pulse"></div>
-                    <span className="text-sm font-medium">Disponible par trabajo</span>
+                    <span className="text-sm font-medium">Disponible para trabajo</span>
                   </div>
                 </div>
               </div>
@@ -138,16 +138,16 @@ export default function Portfolio() {
             <div className="space-y-6">
               <GlassmorphicCard>
                 <p className="text-lg text-zinc-300">
-                  Ingeniero de Software graduado de la Universidad de las Fuerzas Ar-
+                  Ingeniero de Software graduado de la Universidad de las Fuerzas Ar
                   madas ESPE. Profesional proactivo con experiencia en el desarrollo y
                   mantenimiento de sistemas informáticos y soluciones digitales automa-
                   tizadas.
                 </p>
                 <p className="text-lg text-zinc-300 mt-4">
                   Cuento con habilidades sólidas en gestión de bases de datos,
-                  desarrollo frontend y backend, análisis de requerimientos técnicos y op-
-                  timización de procesos administrativos para mejorar la eficiencia orga-
-                  nizacional. Poseo experiencia en proyectos de gestión empresarial y aca-
+                  desarrollo frontend y backend, análisis de requerimientos técnicos y op
+                  timización de procesos administrativos para mejorar la eficiencia orga
+                  nizacional. Poseo experiencia en proyectos de gestión empresarial y aca
                   démica con soluciones web y aplicaciones móviles.
                   He participado en proyectos de gestión empresarial y académica con soluciones web
                   y aplicaciones móviles.
@@ -155,7 +155,7 @@ export default function Portfolio() {
                 <p className="text-lg text-zinc-300 mt-4">
                   Me destaco por mi
                   capacidad de aprendizaje continuo, adaptabilidad a diferentes entornos
-                  tecnológicos, entrega de productos de alta calidad y facilidad para el tra-
+                  tecnológicos, entrega de productos de alta calidad y facilidad para el tra
                   bajo en equipo. Busco una oportunidad que me permita seguir creciendo
                   profesionalmente y aportar valor mediante soluciones tecnológicas.
                 </p>
@@ -165,9 +165,11 @@ export default function Portfolio() {
                     <div className="text-sm text-zinc-500">Nombre</div>
                     <div className="font-medium">Carlos Chasi</div>
                   </div>
-                  <div className="space-y-1">
+                  <div className="space-y-1 min-w-0">
                     <div className="text-sm text-zinc-500">Email</div>
-                    <div className="font-medium">chasicarlos1a@gmail.com</div>
+                    <div className="font-medium break-all">
+                      chasicarlos1a@gmail.com
+                    </div>
                   </div>
                   <div className="space-y-1">
                     <div className="text-sm text-zinc-500">Ubicación</div>

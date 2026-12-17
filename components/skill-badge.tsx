@@ -31,8 +31,7 @@ export function SkillBadge({ name, level }: SkillBadgeProps) {
               viewport={{ once: true }}
             />
           </div>
-
-          <div className="mt-2 text-right text-sm text-zinc-400">{level}%</div>
+          {/* <div className="mt-2 text-right text-sm text-zinc-400">{level}%</div> */}
         </div>
       </div>
     </motion.div>
